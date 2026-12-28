@@ -1,0 +1,665 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jimma University Scholarship Portal</title>
+</head>
+
+<body>
+
+<header>
+    <h1>Jimma University Scholarship Portal</h1>
+    <p>Welcome to the Jimma University Scholarship Application Portal</p>
+
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#details">Scholarship Details</a> |
+        <a href="#requirements">Requirements</a> |
+        <a href="#application">Application Form</a> |
+        <a href="#documents">Document Upload</a> |
+        <a href="#status">Application Status</a> |
+        <a href="#contact">Contact Us</a>
+    </nav>
+</header>
+
+<hr>
+
+<main>
+
+    <!-- 1. HOME PAGE -->
+    <section id="home">
+        <h2>Home</h2>
+
+        <h3>Jimma University Scholarship Opportunities</h3>
+
+        <p>
+            Welcome to the Jimma University Scholarship Portal.
+            This portal provides information about scholarship opportunities
+            and allows eligible applicants to submit their applications.
+        </p>
+
+        <p>
+            Take the opportunity to continue your education and achieve
+            your academic goals.
+        </p>
+
+        <a href="#application">Apply Now</a>
+    </section>
+
+    <hr>
+
+  
+    <section id="details">
+        <h2>Scholarship Details</h2>
+
+        <h3>About the Scholarship</h3>
+
+        <p>
+            This scholarship application portal is designed to collect
+            applications from students seeking financial and academic support.
+        </p>
+
+        <h3>Eligibility Criteria</h3>
+
+        <ul>
+            <li>Applicants should meet the academic requirements.</li>
+            <li>Applicants should provide accurate personal information.</li>
+            <li>Applicants should submit the required supporting documents.</li>
+            <li>Applicants should meet the conditions of the scholarship announcement.</li>
+        </ul>
+
+        <h3>Possible Scholarship Benefits</h3>
+
+        <ul>
+            <li>Full scholarship support</li>
+            <li>Partial scholarship support</li>
+            <li>Tuition fee assistance</li>
+            <li>Accommodation support</li>
+            <li>Financial assistance</li>
+        </ul>
+
+        <p>
+            Actual eligibility criteria and benefits depend on the official
+            scholarship announcement.
+        </p>
+    </section>
+
+    <hr>
+
+  
+    <section id="requirements">
+        <h2>Scholarship Requirements</h2>
+
+        <p>
+            Applicants may be asked to provide the following documents,
+            depending on the scholarship announcement.
+        </p>
+
+        <ol>
+            <li>Recent passport-size photograph.</li>
+            <li>Grade 9–12 transcripts.</li>
+            <li>Grade 12 completion certificate.</li>
+            <li>Entrance examination result.</li>
+            <li>National ID or other identification.</li>
+            <li>Family income certificate.</li>
+            <li>Recommendation letter.</li>
+            <li>Personal statement.</li>
+            <li>University student ID (for existing students).</li>
+            <li>Academic transcript/CGPA (for existing students).</li>
+        </ol>
+
+        <a href="#documents">Upload Your Documents</a>
+    </section>
+
+    <hr>
+
+  
+    <section id="application">
+        <h2>Scholarship Application Form</h2>
+
+        <form action="#" method="post" enctype="multipart/form-data">
+
+    
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <p>Information about the applicant:</p>
+
+                <label for="first-name">First Name:</label>
+                <input type="text" id="first-name" name="first-name"
+                    placeholder="Salem" required>
+                <br><br>
+
+                <label for="middle-name">Middle Name:</label>
+                <input type="text" id="middle-name" name="middle-name"
+                    placeholder="John" required>
+                <br><br>
+
+                <label for="last-name">Last Name:</label>
+                <input type="text" id="last-name" name="last-name"
+                    placeholder="Kube" required>
+                <br><br>
+
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob" required>
+                <br><br>
+
+                <label>Gender:</label>
+
+                <input type="radio" id="male" name="gender"
+                    value="male" required>
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender"
+                    value="female">
+                <label for="female">Female</label>
+                <br><br>
+
+                <label for="nationality">Nationality:</label>
+
+                <select id="nationality" name="nationality" required>
+                    <option value="" disabled selected>Select your nationality</option>
+                    <option value="AF">Afghan</option>
+                    <option value="AL">Albanian</option>
+                    <option value="DZ">Algerian</option>
+                    <option value="AR">Argentine</option>
+                    <option value="AU">Australian</option>
+                    <option value="BD">Bangladeshi</option>
+                    <option value="BE">Belgian</option>
+                    <option value="BR">Brazilian</option>
+                    <option value="CA">Canadian</option>
+                    <option value="CN">Chinese</option>
+                    <option value="DK">Danish</option>
+                    <option value="DJ">Djiboutian</option>
+                    <option value="EG">Egyptian</option>
+                    <option value="ER">Eritrean</option>
+                    <option value="ET">Ethiopian</option>
+                    <option value="FI">Finnish</option>
+                    <option value="FR">French</option>
+                    <option value="DE">German</option>
+                    <option value="GH">Ghanaian</option>
+                    <option value="IN">Indian</option>
+                    <option value="ID">Indonesian</option>
+                    <option value="IQ">Iraqi</option>
+                    <option value="IE">Irish</option>
+                    <option value="IT">Italian</option>
+                    <option value="JP">Japanese</option>
+                    <option value="KE">Kenyan</option>
+                    <option value="MY">Malaysian</option>
+                    <option value="MX">Mexican</option>
+                    <option value="NP">Nepalese</option>
+                    <option value="NL">Dutch</option>
+                    <option value="NG">Nigerian</option>
+                    <option value="PK">Pakistani</option>
+                    <option value="PH">Filipino</option>
+                    <option value="RU">Russian</option>
+                    <option value="RW">Rwandan</option>
+                    <option value="SA">Saudi Arabian</option>
+                    <option value="SO">Somali</option>
+                    <option value="ZA">South African</option>
+                    <option value="SS">South Sudanese</option>
+                    <option value="SD">Sudanese</option>
+                    <option value="SE">Swedish</option>
+                    <option value="CH">Swiss</option>
+                    <option value="TZ">Tanzanian</option>
+                    <option value="TR">Turkish</option>
+                    <option value="UG">Ugandan</option>
+                    <option value="UA">Ukrainian</option>
+                    <option value="GB">British</option>
+                    <option value="US">American</option>
+                    <option value="VN">Vietnamese</option>
+                    <option value="YE">Yemeni</option>
+                    <option value="ZM">Zambian</option>
+                    <option value="ZW">Zimbabwean</option>
+                    <option value="OTHER">Other / Not listed</option>
+                </select>
+                <br><br>
+
+                <label for="residence-region">Region:</label>
+
+                <select id="residence-region" name="residence-region" required>
+                    <option value="" disabled selected>Select your region</option>
+                    <option value="afar">Afar</option>
+                    <option value="amhara">Amhara</option>
+                    <option value="benishangul-gumuz">Benishangul-Gumuz</option>
+                    <option value="central-ethiopia">Central Ethiopia</option>
+                    <option value="gambella">Gambella</option>
+                    <option value="harari">Harari</option>
+                    <option value="oromia">Oromia</option>
+                    <option value="sidama">Sidama</option>
+                    <option value="somali">Somali</option>
+                    <option value="south-ethiopia">South Ethiopia</option>
+                    <option value="south-west-ethiopia">South West Ethiopia</option>
+                    <option value="tigray">Tigray</option>
+                    <option value="addis-ababa">Addis Ababa</option>
+                    <option value="dire-dawa">Dire Dawa</option>
+                    <option value="other">Other / Outside Ethiopia</option>
+                </select>
+                <br><br>
+
+                <label for="zone">Zone:</label>
+                <input type="text" id="zone" name="zone" required>
+                <br><br>
+
+                <label for="woreda">Woreda:</label>
+                <input type="text" id="woreda" name="woreda" required>
+                <br><br>
+
+                <label for="house-number">House Number:</label>
+                <input type="text" id="house-number" name="house-number">
+                <br><br>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" placeholder="+251..." required>
+                <br><br>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email"
+                    placeholder="example@gmail.com" required>
+                <br><br>
+
+                <label for="profile-photo">Profile Photograph:</label>
+                <input type="file" id="profile-photo" name="profile-photo"
+                    accept="image/*" required>
+                <br><br>
+            </fieldset>
+
+    
+            <fieldset>
+                <legend>Educational Background</legend>
+
+                <p>Information about previous education:</p>
+
+                <label for="school">High School Name:</label>
+                <input type="text" id="school" name="school"
+                    placeholder="Enter your high school name" required>
+                <br><br>
+
+                <label for="school-region">High School Region:</label>
+                <select id="school-region" name="school-region" required>
+                    <option value="" disabled selected>Select school region</option>
+                    <option value="afar">Afar</option>
+                    <option value="amhara">Amhara</option>
+                    <option value="benishangul-gumuz">Benishangul-Gumuz</option>
+                    <option value="central-ethiopia">Central Ethiopia</option>
+                    <option value="gambella">Gambella</option>
+                    <option value="harari">Harari</option>
+                    <option value="oromia">Oromia</option>
+                    <option value="sidama">Sidama</option>
+                    <option value="somali">Somali</option>
+                    <option value="south-ethiopia">South Ethiopia</option>
+                    <option value="south-west-ethiopia">South West Ethiopia</option>
+                    <option value="tigray">Tigray</option>
+                    <option value="addis-ababa">Addis Ababa</option>
+                    <option value="dire-dawa">Dire Dawa</option>
+                    <option value="other">Other</option>
+                </select>
+                <br><br>
+
+                <label for="grade-9">Grade 9 Result:</label>
+                <input type="number" id="grade-9" name="grade-9"
+                    min="0" max="100">
+                <br><br>
+
+                <label for="grade-10">Grade 10 Result:</label>
+                <input type="number" id="grade-10" name="grade-10"
+                    min="0" max="100">
+                <br><br>
+
+                <label for="grade-11">Grade 11 Result:</label>
+                <input type="number" id="grade-11" name="grade-11"
+                    min="0" max="100">
+                <br><br>
+
+                <label for="grade-12">Grade 12 Result:</label>
+                <input type="number" id="grade-12" name="grade-12"
+                    min="0" max="100">
+                <br><br>
+
+                <label for="entrance-score">Entrance Examination Result:</label>
+                <input type="number" id="entrance-score" name="entrance-score">
+                <br><br>
+
+                <label for="admission-number">Entrance Examination Admission Number:</label>
+                <input type="text" id="admission-number" name="admission-number">
+                <br><br>
+
+                <label for="graduation-year">Year of Graduation:</label>
+                <select id="graduation-year" name="graduation-year" required>
+                    <option value="" disabled selected>Select year</option>
+                    <option value="2023">2023</option>
+                    <option value="2024">2024</option>
+                    <option value="2025">2025</option>
+                    <option value="2026">2026</option>
+                </select>
+                <br><br>
+
+                <label>Education Stream:</label>
+
+                <input type="radio" id="natural-science"
+                    name="stream" value="natural-science" required>
+                <label for="natural-science">Natural Science</label>
+
+                <input type="radio" id="social-science"
+                    name="stream" value="social-science">
+                <label for="social-science">Social Science</label>
+                <br><br>
+            </fieldset>
+
+    
+            <fieldset>
+                <legend>Family Background</legend>
+
+                <p>Information about the applicant's family:</p>
+
+                <label for="father-name">Father's Name:</label>
+                <input type="text" id="father-name" name="father-name">
+                <br><br>
+
+                <label for="father-occupation">Father's Occupation:</label>
+                <select name="father-occupation" id="father-occupation">
+                    <option value="" disabled selected>Select occupation</option>
+                    <option value="employed">Employed</option>
+                    <option value="self-employed">Self-employed</option>
+                    <option value="unemployed">Unemployed</option>
+                    <option value="retired">Retired</option>
+                    <option value="other">Other</option>
+                </select>
+                <br><br>
+
+                <label for="father-income">Father's Monthly Income:</label>
+                <select name="father-income" id="father-income">
+                    <option value="" disabled selected>Select income</option>
+                    <option value="0">No income</option>
+                    <option value="below-10000">Less than 10,000 ETB</option>
+                    <option value="10000-30000">10,000–30,000 ETB</option>
+                    <option value="above-30000">Above 30,000 ETB</option>
+                </select>
+                <br><br>
+
+                <label for="mother-name">Mother's Name:</label>
+                <input type="text" id="mother-name" name="mother-name">
+                <br><br>
+
+                <label for="mother-occupation">Mother's Occupation:</label>
+                <select name="mother-occupation" id="mother-occupation">
+                    <option value="" disabled selected>Select occupation</option>
+                    <option value="employed">Employed</option>
+                    <option value="self-employed">Self-employed</option>
+                    <option value="unemployed">Unemployed</option>
+                    <option value="retired">Retired</option>
+                    <option value="other">Other</option>
+                </select>
+                <br><br>
+
+                <label for="mother-income">Mother's Monthly Income:</label>
+                <select name="mother-income" id="mother-income">
+                    <option value="" disabled selected>Select income</option>
+                    <option value="0">No income</option>
+                    <option value="below-10000">Less than 10,000 ETB</option>
+                    <option value="10000-30000">10,000–30,000 ETB</option>
+                    <option value="above-30000">Above 30,000 ETB</option>
+                </select>
+                <br><br>
+
+                <label for="family-members">Number of Family Members:</label>
+                <input type="number" id="family-members" name="family-members" min="1">
+                <br><br>
+
+                <label for="siblings">Number of Siblings:</label>
+                <input type="number" id="siblings" name="siblings" min="0">
+                <br><br>
+
+                <label for="economic-status">Family's Economic Situation:</label>
+                <select id="economic-status" name="economic-status">
+                    <option value="" disabled selected>Select</option>
+                    <option value="stable">Stable</option>
+                    <option value="unstable">Unstable</option>
+                </select>
+                <br><br>
+            </fieldset>
+
+            
+            <fieldset>
+                <legend>Scholarship Information</legend>
+
+                <p>Select the type of scholarship support you are applying for:</p>
+
+                <input type="radio" id="full-scholarship"
+                    name="scholarship-type" value="full" required>
+                <label for="full-scholarship">Full Scholarship</label>
+                <br>
+
+                <input type="radio" id="partial-scholarship"
+                    name="scholarship-type" value="partial">
+                <label for="partial-scholarship">Partial Scholarship</label>
+                <br>
+
+                <input type="radio" id="tuition-support"
+                    name="scholarship-type" value="tuition-free">
+                <label for="tuition-support">Tuition Free Support</label>
+                <br>
+
+                <input type="radio" id="accommodation-support"
+                    name="scholarship-type" value="accommodation">
+                <label for="accommodation-support">Accommodation Support</label>
+                <br>
+
+                <input type="radio" id="financial-assistance"
+                    name="scholarship-type" value="financial">
+                <label for="financial-assistance">Financial Assistance</label>
+                <br><br>
+            </fieldset>
+
+        
+            <fieldset>
+                <legend>Personal Statement / Essay</legend>
+
+                <p>
+                    Answer the following questions carefully.
+                    Explain your answers clearly and honestly.
+                </p>
+
+                <label for="application-reason">
+                    1. Why are you applying for this scholarship?
+                </label>
+                <br>
+
+                <textarea id="application-reason" name="application-reason"
+                    rows="5" cols="60" required
+                    placeholder="Explain why you need this scholarship..."></textarea>
+                <br><br>
+
+                <label for="selection-reason">
+                    2. Why should you be selected for this scholarship?
+                </label>
+                <br>
+
+                <textarea id="selection-reason" name="selection-reason"
+                    rows="5" cols="60" required
+                    placeholder="Explain your strengths, achievements, and qualifications..."></textarea>
+                <br><br>
+
+                <label for="future-goals">
+                    3. What are your future educational and career goals?
+                </label>
+                <br>
+
+                <textarea id="future-goals" name="future-goals"
+                    rows="5" cols="60" required
+                    placeholder="Describe your future educational and career plans..."></textarea>
+                <br><br>
+
+                <label for="scholarship-help">
+                    4. How will this scholarship help you achieve your goals?
+                </label>
+                <br>
+
+                <textarea id="scholarship-help" name="scholarship-help"
+                    rows="5" cols="60" required
+                    placeholder="Explain how this scholarship will support your education..."></textarea>
+                <br><br>
+            </fieldset>
+
+          
+            <fieldset id="documents">
+                <legend>Required Documents / Document Upload</legend>
+
+                <p>
+                    Upload the following documents according to the
+                    scholarship announcement. These documents are optional
+                    in this practice form unless specifically required.
+                </p>
+
+                <label for="passport-photo-upload">
+                    1. Recent Passport-Size Photograph:
+                </label>
+                <input type="file" id="passport-photo-upload"
+                    name="passport-photo-upload" accept="image/*">
+                <br><br>
+
+                <label for="transcripts">
+                    2. Grade 9–12 Transcripts:
+                </label>
+                <input type="file" id="transcripts"
+                    name="transcripts" accept=".pdf">
+                <br><br>
+
+                <label for="completion-certificate">
+                    3. Grade 12 Completion Certificate:
+                </label>
+                <input type="file" id="completion-certificate"
+                    name="completion-certificate" accept=".pdf">
+                <br><br>
+
+                <label for="entrance-result-document">
+                    4. Entrance Examination Result:
+                </label>
+                <input type="file" id="entrance-result-document"
+                    name="entrance-result-document" accept=".pdf">
+                <br><br>
+
+                <label for="national-id">
+                    5. National ID or Other Identification:
+                </label>
+                <input type="file" id="national-id"
+                    name="national-id" accept=".pdf,image/*">
+                <br><br>
+
+                <label for="income-certificate">
+                    6. Family Income Certificate:
+                </label>
+                <input type="file" id="income-certificate"
+                    name="income-certificate" accept=".pdf">
+                <br><br>
+
+                <label for="recommendation">
+                    7. Recommendation Letter:
+                </label>
+                <input type="file" id="recommendation"
+                    name="recommendation" accept=".pdf">
+                <br><br>
+
+                <label for="personal-statement-file">
+                    8. Personal Statement:
+                </label>
+                <input type="file" id="personal-statement-file"
+                    name="personal-statement-file" accept=".pdf">
+                <br><br>
+            </fieldset>
+
+        
+            <fieldset>
+                <legend>Declaration and Submission</legend>
+
+                <p>Before submitting the application:</p>
+
+                <input type="checkbox" id="confirm-information"
+                    name="confirm-information" required>
+                <label for="confirm-information">
+                    I confirm that the information I provided is correct.
+                </label>
+                <br><br>
+
+                <input type="checkbox" id="terms-conditions"
+                    name="terms-conditions" required>
+                <label for="terms-conditions">
+                    I agree to the scholarship application terms and conditions.
+                </label>
+                <br><br>
+
+                <input type="checkbox" id="false-information"
+                    name="false-information" required>
+                <label for="false-information">
+                    I understand that providing false information may result in disqualification.
+                </label>
+                <br><br>
+
+                <button type="submit">Submit Application</button>
+                <button type="reset">Reset Form</button>
+            </fieldset>
+
+        </form>
+    </section>
+
+    <hr>
+
+  
+    <section id="status">
+        <h2>Application Status</h2>
+
+        <p>
+            Enter your application ID to check the progress of your
+            scholarship application.
+        </p>
+
+        <form>
+            <label for="application-id">Application ID:</label>
+            <input type="text" id="application-id"
+                name="application-id"
+                placeholder="Enter your application ID" required>
+
+            <button type="button">Check Status</button>
+        </form>
+
+        <p>
+            Possible application statuses:
+        </p>
+
+        <ul>
+            <li>Pending</li>
+            <li>Under Review</li>
+            <li>Approved</li>
+            <li>Rejected</li>
+        </ul>
+    </section>
+
+    <hr>
+    <section id="contact">
+        <h2>Contact Us</h2>
+
+        <p>
+            For questions about scholarship applications, contact the
+            responsible university office using its officially published
+            contact information.
+        </p>
+
+        <p>University: Jimma University</p>
+        <p>Email: [Official University Email]</p>
+        <p>Phone: [Official University Phone Number]</p>
+        <p>Location: Jimma, Ethiopia</p>
+    </section>
+
+</main>
+
+<hr>
+
+<footer>
+    <p>&copy; 2026 Jimma University Scholarship Portal</p>
+    <p>All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
